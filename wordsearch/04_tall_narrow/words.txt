@@ -1,0 +1,5 @@
+stack
+tree
+queue
+heap
+ok
