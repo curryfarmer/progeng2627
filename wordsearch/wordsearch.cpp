@@ -62,7 +62,7 @@ bool search_lines(const std::vector<std::string>& lines,
                   std::vector<std::vector<int>>& bitmap,
                   bool is_column)
 {
-    for(int i = 0; i < static_cast<int>(lines.size()); i++){
+    for(int i = 0; i < lines.size(); i++){
         std::vector<int> indices = wordsearch(lines[i], word);
         if(indices[0] != -1){
             edit_bitmap(bitmap, indices, is_column, i);
